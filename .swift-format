@@ -1,0 +1,6 @@
+{
+  "indentation": { "spaces": 2 },
+  "lineLength": 150,
+  "rules": { "OneVariableDeclarationPerLine": false },
+  "version": 1
+}
